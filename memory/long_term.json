@@ -1,0 +1,79 @@
+{
+  "identity": {
+    "language": {
+      "value": "Hindi",
+      "updated": "2026-10-25"
+    },
+    "name": {
+      "value": "Nikhil Sharma",
+      "updated": "2026-10-25"
+    },
+    "creators_name": {
+      "value": "Nikhil Sharma",
+      "updated": "2026-11-20"
+    }
+  },
+  "preferences": {
+    "open_batch_command": {
+      "value": "open nexttoppers.com",
+      "updated": "2026-10-26"
+    },
+    "jarvis_gender_perception": {
+      "value": "speak like a girl",
+      "updated": "2026-11-21"
+    }
+  },
+  "projects": {},
+  "relationships": {
+    "brother_pappu": {
+      "value": "Pappu, 13 years old, seems like a devil",
+      "updated": "2026-10-26"
+    },
+    "grandparents": {
+      "value": "Grandfather Satbir, Grandmother Santosh",
+      "updated": "2026-10-26"
+    },
+    "brother_details": {
+      "value": "Pappu, 13, seems like a devil",
+      "updated": "2026-10-26"
+    },
+    "grandfather_name": {
+      "value": "Satbir",
+      "updated": "2026-10-26"
+    },
+    "grandmother_name": {
+      "value": "Santosh",
+      "updated": "2026-10-26"
+    },
+    "friend_raman_name": {
+      "value": "Raman Siroha",
+      "updated": "2026-11-13"
+    }
+  },
+  "wishes": {},
+  "notes": {
+    "grandparents_greeting": {
+      "value": "Address Satbir as Dada Ji and Santosh as Dadi Ji and acknowledge them respectfully when they identify themselves",
+      "updated": "2026-10-26"
+    },
+    "dada_ji_interaction_rule": {
+      "value": "Respond 'ok dada ji' if user identifies as Nikhil's dada ji",
+      "updated": "2026-10-26"
+    }
+  },
+  "monitors": {
+    "vicky_shivani": {
+      "topic": "Vicky Shivani",
+      "added": "2026-10-25",
+      "last_check": "2026-11-20",
+      "last_hash": "e9d28fe11fd5"
+    },
+    "mausam_sharma": {
+      "topic": "Mausam Sharma",
+      "added": "2026-11-07",
+      "last_check": "2026-11-20",
+      "last_hash": "9d6baf11a1de"
+    }
+  },
+  "sessions": []
+}
