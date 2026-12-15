@@ -1,0 +1,14 @@
+{
+    "gemini_api_key": "add yours",
+    "os_system": "windows",
+    "hud_style": "face",
+    "assistant_name": "JARVIS",
+    "user_name": "Nikhil",
+    "ui_color": "#3900ff",
+    "push_to_talk_enabled": true,
+    "wake_word_enabled": false,
+    "camera_index": 0,
+    "voice_name": "Aoede",
+    "input_device": "",
+    "output_device": ""
+}
